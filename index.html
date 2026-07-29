@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+button{
+    padding:20px 45px;
+    font-size:28px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    background:#ff4d6d;
+    color:white;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+#message{
+    display:none;
+    max-width:700px;
+    animation:fade .6s ease;
+}
+
+h1{
+    font-size:42px;
+    color:#ff4d6d;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:28px;
+    color:#333;
+    line-height:1.5;
+}
+
+.heart{
+    font-size:80px;
+    margin-top:25px;
+    animation:heartBeat 1s infinite alternate;
+}
+
+@keyframes heartBeat{
+    from{transform:scale(1);}
+    to{transform:scale(1.2);}
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="start">
+    <button onclick="showMessage()">Click Here ❤️</button>
+</div>
+
+<div id="message">
+    <h1>😂 You got pranked!</h1>
+
+    <p>
+        I was just kidding. 🤍<br><br>
+        But don't worry...<br>
+        I have a special surprise for you tomorrow. ❤️
+    </p>
+
+    <div class="heart">❤️</div>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("start").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
